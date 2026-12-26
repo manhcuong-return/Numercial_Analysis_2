@@ -1,0 +1,1 @@
+ảng hệ số tại các điểm
